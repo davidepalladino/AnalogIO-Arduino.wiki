@@ -1,4 +1,4 @@
-AnalogIn is a class of AnalogIO that allows to read from an analog input like an potentiometer, or from a digital input like an encoder. With this class you can specify the device and the resolution of reading. You can create and initialize the object with four different constructors: two of them for the potentiometer, the other two for the encoder.
+AnalogIn is a class of AnalogIO that allows to read from an analog input, like an potentiometer, or from a digital input, like an encoder. With this class you can specify the device and the resolution of reading. You can create and initialize the object with four different constructors: two of them for the potentiometer, the other two for the encoder.
 You can see the file header `AnalogIn.h` on `incl` folder for more details.
 
 ## Constructors for the potentiometer
