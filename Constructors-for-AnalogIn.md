@@ -1,4 +1,4 @@
-AnalogIn is a class of AnalogIO that allows to read from an analog input, like an potentiometer, or from a digital input, like an encoder. With this class you can specify the device and the resolution of reading. You can create and initialize the object with four different constructors: two of them for the potentiometer, the other two for the encoder.
+AnalogIn is a class of AnalogIO that allows to read a value from an analog input, like an potentiometer, or from a digital input, like an encoder. With this class you can specify the device and the resolution of reading. You can create and initialize the object with four different constructors: two of them for the potentiometer, the other two for the encoder.
 You can see the file header `AnalogIn.h` on `incl` folder for more details.
 
 ## Constructors for the potentiometer
@@ -17,7 +17,7 @@ The second constructor adds the resolution of reading. In example:
 ```c++
 AnalogIn potentiometer(A0, BIT8);
 ```
-The second parameter is `resolution_t` type and the value must be between `BIT4`, `BIT6`, `BIT8`, `BIT10` and `BIT12`. The last resolution, `BIT12`, is only for boards DUE, ZERO or MKR family. If you try to set it with a different board, the resolution will be `BIT10`. There is an other constant, `BIT12`, reserved for encoder's device; if you try to set it, the resolution will be `BIT10`. Here the complete signature:
+The second parameter is `resolution_t` type and the value must be between `BIT4`, `BIT6`, `BIT8`, `BIT10` and `BIT12`. The last resolution, `BIT12`, is only for boards DUE, ZERO or MKR family. If you try to set it with a different board, the resolution will be `BIT10`. There is an other constant, `NULL`, reserved for encoder's device; if you try to set it, the resolution will be `BIT10`. Here the complete signature:
 ```c++
 AnalogIn(uint8_t pin, resolution_t resolution);
 ```
