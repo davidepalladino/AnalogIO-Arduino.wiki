@@ -13,7 +13,7 @@ AnalogOut(uint8_t pin);
 ### Second constructor
 The second constructor adds the resolution of writing. In example:
 ```c++
-AnalogOut led(5, BIT10);
+AnalogOut led(5, BIT6);
 ```
 The second parameter is `resolution_t` type and the value must be between `BIT4`, `BIT6`, `BIT8`, `BIT10` and `BIT12`. The last two resolutions, `BIT10` and `BIT12`, is only for boards DUE, ZERO or MKR family. If you try to set it with a different board, the resolution will be `BIT8`. There is an other constant, `NULL`, reserved for encoder's device and `AnalogIn` class; if you try to set it, the resolution will be `BIT8`. Here the complete signature:
 ```c++
