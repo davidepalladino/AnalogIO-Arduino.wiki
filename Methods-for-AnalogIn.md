@@ -1,4 +1,4 @@
-After the creation of the object, you'll be able to get the max value can be read. If the device is an encoder, you'll be able get and set the speed of variation of the value in reading. Here the public methods, but you can see the file header `AnalogIn.h` on `incl` folder for more details.
+After the creation of the object, you'll be able to get the max value can be read. If the device is an encoder, you'll be able get and set the speed of variation of the value in reading. Above all, you can read the value from the device. Here the public methods, but you can see the file header `AnalogIn.h` on `incl` folder for more details.
 
 ### setSpeed
 With this method you can set the speed of variation of the value if the device is an encoder, with a value between `MIN_SPEED` and `MAX_SPEED`. Else if is not an encoder, the value will not change. In example:
@@ -30,7 +30,7 @@ uint8_t getSpeed();
 ```
 
 ### read
-With this method you can get the value from a device. There are two methods, one for a potentiometer and other for an encoder. For a potentiometer, in example:
+With this method you can read the value from a device. There are two methods, one for a potentiometer and other for an encoder. For a potentiometer, in example:
 ```c++
 unsigned int value = potentiometer.read();
 ```
