@@ -38,7 +38,7 @@ The second constructor adds the resolution of reading. In example:
 ```c++
 AnalogIn encoder(2, 3, BIT8);
 ```
-The second parameter is `resolution_t` type and the value must be between `NONE`, `BIT4`, `BIT6`, `BIT8`, `BIT10` and `BIT12`. If you set `NONE`, the max value will be `1` to indicate a movement to right, or increase ; `-1` to left, or decrease. Moreover, will be called "pinMode" in `INPUT` mode. Here the complete signature:
+The second parameter is `resolution_t` type and the value must be between `NONE`, `BIT4`, `BIT6`, `BIT8`, `BIT10` and `BIT12`. If you set to "NONE", the min and max value will not be considered. Moreover, will be called "pinMode" in `INPUT` mode. Here the complete signature:
 ```c++
 AnalogIn(uint8_t pinA, uint8_t pinB, resolution_t resolution);
 ```
