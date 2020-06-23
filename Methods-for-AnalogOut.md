@@ -13,9 +13,9 @@ uint16_t getMaxValue();
 ### write
 With this method you can write the value to a device. In example:
 ```c++
-led.write(58);
+unsigned short valueWritten = led.write(58);
 ```
-The only parameter is `uint16_t` type and will be the value that will have to be written. There is not a return value. Here the complete signature:
+The only parameter is `uint16_t` type and will be the value that will have to be written. There return value is the value written. Here the complete signature:
 ```c++
-void write(uint16_t value);
+uint16_t write(uint16_t value);
 ```
