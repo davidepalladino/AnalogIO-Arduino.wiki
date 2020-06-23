@@ -1,7 +1,7 @@
 AnalogOut is a class of AnalogIO that allows to write a value on digital output, exactly on PWM pin. With this class you can specify the resolution of writing. You can create and initialize the object with two different constructors. For more details, see the file header `AnalogOut.h` on `incl` folder.
 
 ### First constructor
-The first constructor assigns the digital pin, where the value will be write. In example:
+The first constructor assigns the digital pin, where the value will be written. In example:
 ```c++
 AnalogOut led(5);
 ```
