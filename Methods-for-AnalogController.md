@@ -1,7 +1,7 @@
 After the creation of the object you'll be able to read, write, manually set or get the value, without worrying about the normalization if the two resolutions of the objects are different. Every method has the right controls. Here the public methods, but you can see the file header `AnalogController.h` on `incl` folder for more details.
 
 ### setValue
-With this method you can set the value. The max value will be considered from the object `AnalogIn` if exists, and its resolution is not equal to "NONE"; else, the max value will be considered he object `AnalogOut`. In example, we consider that `AnalogIn` is set with `BIT8` on resolution:
+With this method you can set the value. The max value will be considered from the object `AnalogIn` if exists, and its resolution is not equal to `NONE`; else, the max value will be considered he object `AnalogOut`. In example, we consider that `AnalogIn` is set with `BIT8` on resolution:
 ```c++
 controllerLed.setValue(128);
 ```
