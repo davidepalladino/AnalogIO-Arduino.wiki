@@ -32,7 +32,7 @@ int32_t getValue();
 ```
 
 ### getSpeed
-With this method you can get the speed of variation of the value if the device is an encoder. Else if the device is not an encoder, the value will be `0`. In example:
+With this method you can get the speed of variation of the value if the device is an encoder. Else if the device is not an encoder, or the object `AnalogIn` doesn't exist, the value will be `0`. In example:
 ```c++
 unsigned short actualSpeed = controllerLed.getSpeed();
 ```
