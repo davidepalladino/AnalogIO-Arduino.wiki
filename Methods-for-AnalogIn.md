@@ -11,13 +11,13 @@ void setSpeed(uint8_t speed);
 ```
 
 ### getMaxValue
-With this method you can get the max value that can be read, or `0` if the resolution is set to `NONE`. In example:
+With this method you can get the max value that can be read, or the max possible at 32 bit if the resolution is set to `NONE`. In example:
 ```c++
-unsigned int maxValue = device.getMaxValue();
+int maxValue = device.getMaxValue();
 ```
-Where `device` will be a potentiometer or an encoder. There is not parameters, and the return value is `uint16_t` type. Here the complete signature:
+Where `device` will be a potentiometer or an encoder. There is not parameters, and the return value is `int32_t` type. Here the complete signature:
 ```c++
-uint16_t getMaxValue();
+int32_t getMaxValue();
 ```
 ### getSpeed
 With this method you can get the speed of variation of the value if the device is an encoder. Else if the device is not an encoder, the value will be `0`. In example:
