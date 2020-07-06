@@ -4,7 +4,7 @@ In this page you can know the symbolic constants of the library `AnalogIO`.
 |-|-|
 |`MIN_SPEED`|`1`|
 |`MAX_SPEED`|`16`|
-|`VALUE_NONE`|`0`|
+|`VALUE_NONE`|Max value at 32 bit|
 |`MIN_VALUE_BIT`|`0`|
 |`MAX_VALUE_BIT4`|`15`|
 |`MAX_VALUE_BIT6`|`64`|
