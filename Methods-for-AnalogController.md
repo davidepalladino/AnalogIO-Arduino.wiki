@@ -31,6 +31,26 @@ There is not parameters, and the return value is `int32_t` type. Here the comple
 int32_t getValue();
 ```
 
+### getMaxValueIn
+With this method you can get the max value that can be read, or `0` if the object `AnalogIn` doesn't exist. In example:
+```c++
+int maxValueIn = controllerLed.getMaxValueIn();
+```
+There is not parameters, and the return value is `int32_t ` type. Here the complete signature:
+```c++
+int32_t getMaxValueIn();
+```
+
+### getMaxValueOut
+With this method you can get the max value that can be written, or `0` if the object `AnalogOut` doesn't exist. In example:
+```c++
+unsigned int maxValueOut = controllerLed.getMaxValueOut();
+```
+There is not parameters, and the return value is `uint16_t` type. Here the complete signature:
+```c++
+uint16_t getMaxValueOut();
+```
+
 ### getSpeed
 With this method you can get the speed of variation of the value if the device is an encoder. Else if the device is not an encoder, or the object `AnalogIn` doesn't exist, the value will be `0`. In example:
 ```c++
