@@ -94,7 +94,7 @@ With this method you can active the blink for `times` in `timeout` milliseconds,
 ```c++
 controllerLed.blink(3, 1000);
 ```
-The first and second parameters are `uint8_t` type. There is not a return value. Here the complete signature:
+The first parameter is `uint8_t`, and the second is `uint32_t` type. There is not a return value. Here the complete signature:
 ```c++
-void blink(uint8_t times, uint8_t timeOut);
+void blink(uint8_t times, uint32_t timeOut);
 ```
